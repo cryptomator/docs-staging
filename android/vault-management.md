@@ -40,13 +40,21 @@ And last but not least, create a **secure** password for your vault. Basically, 
 
 ![How to create a new vault with Android](/img/android/create-new-vault-7-set-password.png)
 
+Choose a [good password](/security/best-practices/.md#good-passwords).
+
 warning
 
-You have to remember this password at all times because there is **no way to access your data if you forget your password**. Choose a [good password](/security/best-practices/.md#good-passwords) to make your data secure.
+Keep your vault password and [recovery key](#show-recovery-key) somewhere safe. If you forget your password, you can reset it with your recovery key. Without either one, Cryptomator Support cannot restore access to your vault.
 
 After you have confirmed your password, the vault is created. You will find it now on the start page of your Cryptomator app, where you can open your vault and optionally change settings.
 
 ![How to create a new vault with Android](/img/android/create-new-vault-8-creating-vault.png)![How to create a new vault with Android](/img/android/create-new-vault-9-finish.png)
+
+## Show Recovery Key[​](#show-recovery-key "Direct link to Show Recovery Key")
+
+Cryptomator shows the recovery key when you create a password-protected vault. To show it for an existing vault, tap the arrow next to the vault, choose *Show recovery key*, and enter the current vault password.
+
+To save the recovery key, tap *Copy* and paste it into a password manager, or keep a secure paper copy. Keep it as safe as your password and don't share it. If you forget the password, you can [reset it in Cryptomator Desktop](/desktop/password-and-recovery-key/.md#reset-password) with the recovery key you saved earlier.
 
 ## Add Existing Vaults[​](#add-existing-vaults "Direct link to Add Existing Vaults")
 
@@ -104,9 +112,7 @@ Enter the old password and choose a **secure** new one. Basically, you have the 
 
 ![How to change a vault password with Android](/img/android/change-password-vault-2-change-password.png)
 
-warning
-
-You have to remember this password at all times because there is **no way to access your data if you forget your password**. Choose a [good password](/security/best-practices/.md#good-passwords) to make your data secure.
+If you forgot the current password, see the [recovery key instructions](#show-recovery-key).
 
 Start the process using the `CHANGE PASSWORD` button.
 
