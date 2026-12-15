@@ -12,4 +12,4 @@ The "Full Version" is basically the same as Cryptomator with the in-app purchase
 
 ## Requirements[​](#requirements "Direct link to Requirements")
 
-Requires iOS 14.0 or later. Compatible with iPhone, iPad, and iPod touch.
+Requires iOS 17.0 or iPadOS 17.0 or later. Compatible with iPhone and iPad.
