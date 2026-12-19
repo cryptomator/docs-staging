@@ -12,7 +12,7 @@ This page collects errors users frequently run into and their known solutions. F
 
 1. Update Cryptomator to the [latest version](https://cryptomator.org/downloads/)
 
-2. In `Preferences` → `Virtual Drive`, make sure `WinFsp (Local Drive)` is selected. In the affected vault's `Vault Options` → `Mounting`, set the volume type to `default`.
+2. In `Preferences` → `Virtual Drive`, make sure `WinFsp (Local Drive)` is selected. In the affected vault's `Vault Options` → `Mounting`, set `Volume Type` to `Default (…)`.
 
 3. If the problem persists, apply custom mount options:
 

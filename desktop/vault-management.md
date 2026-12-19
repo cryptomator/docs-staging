@@ -42,6 +42,8 @@ You can select this option if the vault is unlocked as soon as Cryptomator start
 
 2. Mounting - Settings that manage how and where a vault is mounted.
 
+With `Volume Type` set to `Default (…)`, the vault follows the default volume type in `Preferences` → `Virtual Drive`. Any other entry overrides the default for this vault, so changing the default does not affect it. See [Changing the Volume Type of a Vault](/desktop/volume-type/.md#changing-the-volume-type-of-a-vault) for details.
+
 note
 
 The mount options depend on the selected [volume type](/desktop/volume-type/.md).
