@@ -19,7 +19,7 @@ We maintain archives of all Cryptomator versions along with detailed changelogs 
 3. Accept the license.
 4. Drag & drop Cryptomator into the Applications folder.
 
-On macOS, Cryptomator will use WebDAV volume type by default if no FUSE driver is installed on the system. But we recommend installing *macFUSE* or *FUSE-T* for a smoother file browsing experience. Install *macFUSE* if your Mac comes with an Intel CPU or install *FUSE-T* if your Mac comes with an Apple Silicon CPU.
+On macOS, Cryptomator will use WebDAV volume type by default if no FUSE driver is installed on the system. But we recommend installing *macFUSE* or *FUSE-T* for a smoother file browsing experience. Install *macFUSE* if your Mac comes with an Intel CPU or install *FUSE-T* if your Mac comes with an Apple Silicon CPU. On a Mac with Apple Silicon and macOS 27 or later, you can instead select the [FSKit (Experimental)](/desktop/volume-type/.md#fskit) volume type, which needs no additional installation.
 
 note
 
