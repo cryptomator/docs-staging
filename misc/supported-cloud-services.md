@@ -25,9 +25,10 @@ The following Cloud Services are natively supported by Cryptomator for Android a
 | Dropbox                                                            | ✅ [2](#user-content-fn-no-fdroid-main)                                                                                 | ✅  |
 | Google Drive                                                       | ✅ [2](#user-content-fn-no-fdroid-main) [3](#user-content-fn-no-fdroid-cryptomator) [4](#user-content-fn-no-accrescent) | ✅  |
 | OneDrive                                                           | ✅ [2](#user-content-fn-no-fdroid-main)                                                                                 | ✅  |
+| SharePoint                                                         | ✅ [2](#user-content-fn-no-fdroid-main)                                                                                 | ✅  |
 | pCloud                                                             | ✅ [2](#user-content-fn-no-fdroid-main)                                                                                 | ✅  |
 | S3                                                                 | ✅                                                                                                                      | ✅  |
-| Box.com                                                            | ❌                                                                                                                      | ✅  |
+| Box.com                                                            | ✅ [2](#user-content-fn-no-fdroid-main)                                                                                 | ✅  |
 | iCloud                                                             | ❌                                                                                                                      | ✅  |
 | Local device storage                                               | ✅                                                                                                                      | ✅  |
 | Spaces provided by other apps [5](#user-content-fn-file-providers) | ✅                                                                                                                      | ✅  |
@@ -83,7 +84,7 @@ This applies to both Cryptomator for Android and Cryptomator for iOS.
 
 1. **We recommend using the** [**Google Play Store (Freemium) variant**](/android/setup/.md#google-play-store-freemium) **of Cryptomator for Android users** for the best experience. Please see [here](/android/setup/.md#differences-between-variants-and-how-to-choose) for more information about the different Cryptomator for Android variants and the reasoning behind those. [↩](#user-content-fnref-android-recommendation)
 
-2. Not supported by the [Main F-Droid repo variant](/android/setup/.md#main-f-droid-repository) because this Cloud Service requires an API key. [↩](#user-content-fnref-no-fdroid-main) [↩2](#user-content-fnref-no-fdroid-main-2) [↩3](#user-content-fnref-no-fdroid-main-3) [↩4](#user-content-fnref-no-fdroid-main-4)
+2. Not supported by the [Main F-Droid repo variant](/android/setup/.md#main-f-droid-repository) because this Cloud Service requires an API key. [↩](#user-content-fnref-no-fdroid-main) [↩2](#user-content-fnref-no-fdroid-main-2) [↩3](#user-content-fnref-no-fdroid-main-3) [↩4](#user-content-fnref-no-fdroid-main-4) [↩5](#user-content-fnref-no-fdroid-main-5) [↩6](#user-content-fnref-no-fdroid-main-6)
 
 3. Not supported by the [Cryptomator F-Droid repo variant](/android/setup/.md#cryptomator-f-droid-repository) because this Cloud Service requires proprietary dependencies. [↩](#user-content-fnref-no-fdroid-cryptomator)
 
